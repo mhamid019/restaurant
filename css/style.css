@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap');
+
+/* ********************************* reset code ***************************** */
+*, ::before, ::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: 15px;
+    --ff: Montserrat, system-ui, sans-serif;
+    --grand-hotel: "Grand Hotel", cursive;
+    --yellow: #ffc200;
+    --common-bg-color: #303030;
+    scroll-behavior: smooth;
+    scroll-padding-bottom: 40px;
+}
+
+body {font: 16px/1.25 var(--ff)}
+img {vertical-align: bottom; display: inline-block;}
+button {padding: 0; margin: 0;}
+label {display: inline-block;}
+p {margin: 1rem 0;}
+:disabled {cursor: not-allowed;}
+.img-resp {max-width: 100%; height: auto;}
+ul {list-style: none}
+a {text-decoration: none;}
+.text-center {text-align: center;}
+.desc {font-size: 25px;}
+.btn {
+    width: 200px;
+    line-height: 50px;
+    background: var(--yellow);
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+.title {font: 100px var(--grand-hotel); color: var(--yellow);}
+.flex {display: flex;}
+.justify-space-even {justify-content: space-evenly;}
+.justify-space-bet {justify-content: space-between;}
+.justify-center {justify-content: center;}
+.align-center {align-items: center;}
+.flex-end {align-items: flex-end;}
+.flex-column {flex-direction: column;}
+
+
+/* *********************************** 12 grid ********************************** */
+.container {max-width: 1200px; margin: auto; padding: 0 1rem;}
+.row {display: grid; grid-template-columns: repeat(12, 1fr); gap: 1rem;}
+.col-1 {grid-column: span 1;}
+.col-2 {grid-column: span 2;}
+.col-3 {grid-column: span 3;}
+.col-4 {grid-column: span 4;}
+.col-5 {grid-column: span 5;}
+.col-6 {grid-column: span 6;}
+.col-7 {grid-column: span 7;}
+.col-8 {grid-column: span 8;}
+.col-9 {grid-column: span 9;}
+.col-10 {grid-column: span 10;}
+.col-11 {grid-column: span 11;}
+.col-12 {grid-column: span 12;}
+
+/* ****************************** custom css ******************************* */
+header {background: #461820 url(../img/banner.jpg) no-repeat center/cover; padding: 30px 0 230px; color: #fff;}
+header p {font-size: 2rem; margin: 50px 0 40px;}
+header nav a {color: #fff;}
+header .nav-bar,  header img {line-height: 40px;}
+.main-heading {font: 6.6rem/1.2 var(--grand-hotel); color: var(--yellow); margin-top: 120px;}
+header .menu {
+    display: none;
+    position: absolute;
+    right: 20px;
+    top: 14px;
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+.menu span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: #b7f900;
+    margin: 5px auto;
+}
+
+header .fixed {
+    width: 100%;
+    position: fixed;
+    left: 0;
+    z-index: 999;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 5px 1rem;
+    transition: 0.3s;
+}
+
+.fixed:hover {background: rgba(0, 0, 0, 1);}
+
+/* ************************************ wrap-1 *********************************** */
+.wrap-1 {padding: 8rem 0 6.7rem;}
+.wrap-1 h2 {font: 70px var(--grand-hotel);}
+.wrap-1 .mtop {margin-top: 70px;}
+.wrap-1 .title {font: 40px var(--grand-hotel); color: #000; margin-top: 1rem;}
+
+/* ************************************ wrap-2 *********************************** */
+.wrap-2 {background: #87313f url(../img/wrap2_bg.jpg) no-repeat bottom center/cover; padding: 160px 0 80px; color: #fff;}
+.wrap-2 .desc {margin: 0 0 30px;}
+
+/* ************************************ wrap-3 *********************************** */
+.wrap-3 {background: var(--common-bg-color) url(../img/wrap3_bg.png) no-repeat center/cover; padding: 100px 0 180px; color: #fff;}
+.wrap-3 .desc {margin: 50px 0 100px;}
+.wrap-3 .stat-box {
+    width: 236px;
+    height: 236px;
+    border: 4px solid var(--yellow);
+    border-radius: 50%;
+    margin-bottom: 2rem;
+}
+.wrap-3 .stat-num {font: 700 50px var(--ff); color: var(--yellow);}
+.wrap-3 .stat-text {text-transform: uppercase; font: 600 28px var(--ff); }
+
+/* ************************************ wrap-4 *********************************** */
+.wrap-4 {background: url(../img/wrap4_bg.jpg) no-repeat top center/cover; padding: 120px 0; color: #fff;}
+.wrap-4 .desc {margin: 20px 0 60px;}
+
+/* ************************************ wrap-5 *********************************** */
+.wrap-5 {background: url(../img/wrap5_bg.jpg) no-repeat top center/cover; padding: 252px 0;}
+.wrap-5 .desc {font: 300 44px/1.2 var(--ff)}
+.wrap-5 .title {font: 75px var(--grand-hotel); color: #000;}
+
+/* ************************************ wrap-6 *********************************** */
+.wrap-6 {background: #f4f4f4 url(../img/wrap3_bg.png) no-repeat top center/cover; padding: 150px 0 200px;}
+.wrap-6 .desc {margin: 50px 0 80px; color: #333;}
+.wrap-6 .input-box {
+    max-width: 500px;
+    margin: auto;
+}
+.wrap-6 input {
+    width: 75%;
+    height: 50px;
+    background: #f4f4f4;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    box-shadow: 0 0 40px #d0c0c0;
+    padding-left: 15px;
+    font-size: 1.2rem;
+}
+.wrap-6 .btn {box-shadow: 0 0 40px #d0c0c0;}
+.wrap-6 ::placeholder {font-size: 1.2rem;}
+.wrap-6 form p {margin-top: 2rem;}
+
+
+/* ************************************ footer *********************************** */
+footer {padding: 100px 0 20px; background-color: #303030; color: #ddd;}
+footer a {display: inline-block;}
+footer h2 {font: 400 30px var(--ff);}
+footer a {color: #ddd; margin-top: 10px; transition: 0.4s;}
+footer a:hover {color: #0000EE;}
+footer .social-icons a {
+    width: 40px;
+    line-height: 40px;
+    background: #eee;
+    border-radius: 50%;
+    color: #333;
+    text-align: center;
+    font-size: 1.4rem;
+    margin-right: 0.5rem;
+    transition: 0.4s;
+}
+.social-icons a:hover {background: rgb(255, 129, 129);}
+footer hr {margin: 4rem 0 2rem; border-color: #999;}
+.author {color: #888; text-align: center;}
+.author span {color: #afacac;}
+#scrollTop {
+    width: 30px;
+    line-height: 30px;
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-align: center;
+    opacity: 0;
+    color: #ddd;
+    pointer-events: none;
+}
+#scrollTop:hover {background: rgba(0, 0, 0, 0.8);}
+
+
+
+
+
+
+
+
+
+/* **************************** for responsive media *********************** */
+
+@media screen and (max-width: 980px) {
+.col-t-1 {grid-column: span 1;}
+.col-t-2 {grid-column: span 2;}
+.col-t-3 {grid-column: span 3;}
+.col-t-4 {grid-column: span 4;}
+.col-t-5 {grid-column: span 5;}
+.col-t-6 {grid-column: span 6;}
+.col-t-7 {grid-column: span 7;}
+.col-t-8 {grid-column: span 8;}
+.col-t-9 {grid-column: span 9;}
+.col-t-10 {grid-column: span 10;}
+.col-t-11 {grid-column: span 11;}
+.col-t-12 {grid-column: span 12;}
+
+header {background: #461820 url(../img/banner_md.jpg) no-repeat center/cover; padding: 30px 0 150px;}
+header .btn {display: block; margin: auto;}
+header .main-heading {margin-top: 60px;}
+header p {margin: 2rem 0;}
+header nav a {font-weight: bold; letter-spacing: 1px; text-shadow: 1px 1px 4px #333, 0 0 20px #222;}
+
+.wrap-1 .title {margin-top: 18px;}
+
+}
+
+@media screen and (max-width: 767px) {
+.col-m-1 {grid-column: span 1;}
+.col-m-2 {grid-column: span 2;}
+.col-m-3 {grid-column: span 3;}
+.col-m-4 {grid-column: span 4;}
+.col-m-5 {grid-column: span 5;}
+.col-m-6 {grid-column: span 6;}
+.col-m-7 {grid-column: span 7;}
+.col-m-8 {grid-column: span 8;}
+.col-m-9 {grid-column: span 9;}
+.col-m-10 {grid-column: span 10;}
+.col-m-11 {grid-column: span 11;}
+.col-m-12 {grid-column: span 12;}
+
+.flex-column-m {flex-direction: column;}
+.title {font-size: 70px;}
+
+header {background: #461820 url(../img/banner_sm.jpg) no-repeat center/cover; padding: 20px 0 50px;}
+header .main-heading {margin-top: 30px; font-size: 5rem;}
+header .desc {font-size: 1.2rem; margin: 1rem 0;}
+
+header .menu {display: block; top: 10px;}
+
+header .collapse {
+    display: block;
+    position: absolute;
+    width: 100%;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.9);
+    left: 0;
+    top: 44px;
+    transition: 0.2s;
+}
+.collapse.hidden {left: -100%;}
+.collapse ul {flex-direction: column; justify-content: center;}
+.collapse a {display: block; text-align: center; line-height: 44px;}
+
+.wrap-1 {padding: 5rem 0 6rem;}
+.wrap-2 img {width: 350px;}
+.m-center {text-align: center;}
+
+.wrap-4 img {width: 350px;}
+
+.wrap-6 .btn {margin-top: 1rem; width: 140px; line-height: 46px;}
+
+}
+
+@media screen and (max-width: 460px) {
+.col-p-1 {grid-column: span 1;}
+.col-p-2 {grid-column: span 2;}
+.col-p-3 {grid-column: span 3;}
+.col-p-4 {grid-column: span 4;}
+.col-p-5 {grid-column: span 5;}
+.col-p-6 {grid-column: span 6;}
+.col-p-7 {grid-column: span 7;}
+.col-p-8 {grid-column: span 8;}
+.col-p-9 {grid-column: span 9;}
+.col-p-10 {grid-column: span 10;}
+.col-p-11 {grid-column: span 11;}
+.col-p-12 {grid-column: span 12;}
+
+header .main-heading {margin-top: 20px; font-size: 4rem;}
+header .btn {width: 120px; line-height: 40px;}
+
+.wrap-3 .stat-box {width: 200px; height: 200px;}
+.wrap-4 img {margin-top: 2rem;}
+.wrap-5 .title {font-size: 4rem;}
+}
